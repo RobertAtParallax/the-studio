@@ -46,6 +46,20 @@ will be.
 - **Make video** renders the final file with a progress bar, and it goes back on the card it belongs to.
 - **Watch and edit from the card.** Open a video from its card and the whole editor is right there, with the finished video ready to play, so you can approve it or change it without leaving the card.
 
+**▌ Storyboards: plan the video before anything is animated**
+- A storyboard opens right on the card: every scene is a **live tile** drawn from a reusable cartoon kit (the owner,
+  family members, phones, stamps, sets), with its on-screen line, spoken line and length. Tap a tile to play that scene.
+- **Drag scenes** into a new order, duplicate one, or move it to a trash row it can come back from.
+- Pick a scene and **edit it yourself**: move, resize and turn the pieces, change the pose and mood, swap a prop, change
+  the words and the length. Or pick scenes and **ask the team** in one box.
+- **Play it all** runs the whole board as a rough animatic, so you judge the flow and pacing before any animation work.
+- **Approve** marks the board as the one the team animates from. Every save is a version with who made it and a one-tap
+  roll back, and a change after approval takes the approval off, so nothing gets animated from a board you did not OK.
+
+![The storyboard: live scene tiles, Play it all and Approve](../assets/video-studio/storyboard-light.png)
+
+![Play it all: the whole storyboard as a rough animatic](../assets/video-studio/storyboard-play-light.png)
+
 **▌ Phone and desktop**
 - One-handed on a phone. On a computer, the preview sits in the middle, words, style, versions and the team chat at
   the side, and a timeline across the bottom, with the keyboard shortcuts you expect.
