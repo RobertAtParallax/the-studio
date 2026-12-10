@@ -4,6 +4,7 @@ Newest first. Plain English.
 
 ## Unreleased
 
+- **Logo Lab joins The Studio.** A design studio for logos, posts, flyers and cards inside Odoo, with templates in your brand, layers, Draw & fix, Split into layers, Generate and PNG, JPG, SVG or layered PSD downloads. Its own page, a Light and Dark example and a phone shot, sample data only.
 - **Video Studio: storyboards.** Plan a video as live scene tiles drawn from a cartoon kit: drag to reorder, edit a scene yourself or ask the team, Play it all as a rough animatic, and Approve the board the team animates from. Two Light screenshots, sample data only.
 - **Video Studio: watch and edit from the card.** A video opened from its card shows the editor and the finished video in the same window. Screenshot to follow.
 - **Routines: on your calendar.** Coming runs and past runs show on your calendar; hourly routines are one item a day. Light screenshot, sample data only.

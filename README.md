@@ -12,16 +12,17 @@
 ║              the creative suite that runs next to your AI team               ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
- > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   ROUTINES [LIVE]_
+ > STUDIO.STATUS   TELEPROMPTER [LIVE]   VIDEO STUDIO [LIVE]   ROUTINES [LIVE]   LOGO LAB [LIVE]_
 ```
 
-**The Studio is where the content gets made and the work gets planned.** Three programs that live inside Odoo, next
+**The Studio is where the content gets made and the work gets planned.** Four programs that live inside Odoo, next
 to your cards and your AI team: a teleprompter that records straight into the right folder, a video editor built
-for the phone, and one place to see, change and create every routine the team runs.
+for the phone, one place to see, change and create every routine the team runs, and a design studio for logos and
+posts.
 
 Everything here is built and used every day to run a real business, not a demo.
 
-`3 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
+`4 programs live` · `public showcase, private programs` · `Light and Dark` · `phone and desktop`
 
 ![The Studio: Teleprompter, Video Studio and Routines](assets/hero.png)
 
@@ -34,6 +35,7 @@ Everything here is built and used every day to run a real business, not a demo.
 | **[Teleprompter](projects/teleprompter.md)** | record | Your script scrolls right next to the lens, and the take lands in the card's own folder, ready to edit. |
 | **[Video Studio](projects/video-studio.md)** | edit | A phone-first video editor: fix a caption word, restyle any text, change the timing, then make the video. |
 | **[Routines](projects/routines.md)** | plan | Every routine your AI team runs, as a map: change any step in plain English, or create a new routine from one sentence. |
+| **[Logo Lab](projects/logo-lab.md)** | design | Logos, posts, flyers and cards in a design studio that feels like the one you know, with your brand already loaded. |
 
 ### ▌ Teleprompter: record
 Open a card that needs a video and press **Record this video**. The camera fills the screen and the card's script
@@ -62,6 +64,15 @@ map as it happens, and see how every routine connects to the others.
 
 ![Routines: one routine as a map](assets/routines/map-light.png)
 
+### ▌ Logo Lab: design
+Pick a size and start from a template that is already in your brand colors and fonts, or from a blank page. Add
+words from hundreds of free fonts, free photos and clip art, your logo, or your own files, including layered
+Photoshop files. Every thing is a layer you can reorder, lock, hide, group, fade and blend. Paint, erase and fill
+inside the lines, pull a flat logo apart into one layer per color, lift out a plain background, or describe a new
+picture and have it drawn for you. Download a PNG, JPG, SVG or a layered PSD. Free, with no extra account.
+
+![Logo Lab: a template on the page](assets/logo-lab/editor-light.png)
+
 ---
 
 ## Built separate. Better together.
@@ -74,6 +85,7 @@ useful alone, and better together.**
 | **Teleprompter** | A teleprompter and recorder in Odoo, opened from a card or on its own. |
 | **Teleprompter + Video Studio** | Record on the phone, edit on the phone, and the finished video goes back on the card. |
 | **Routines** | Every scheduled job as a map you can read, change and create in plain English. |
+| **Logo Lab** | Logos and posts made inside Odoo, in your brand, downloaded in the file type you need. |
 | **The Studio + The Grid** | An always-on AI team that writes the scripts, cuts the videos, lines up the posts, and shows you every routine it runs. |
 
 ---
@@ -82,7 +94,7 @@ useful alone, and better together.**
 
 - **Lives where the work is.** Inside Odoo, next to the cards, the chats and the files.
 - **Phone first, desktop friendly.** Every screen works one-handed on a phone and spreads out on a big screen.
-- **Light and Dark.** Teleprompter and Routines follow your theme; the Video Studio editor is a dark studio in both.
+- **Light and Dark.** Teleprompter and Routines follow your theme; the Video Studio editor is a dark studio in both, and Logo Lab keeps its bright design-studio look in both.
 - **Nothing is lost.** Takes, video versions and routine changes are all kept, and any of them can be brought back.
 - **Humans stay in charge.** The team drafts; you approve. Nothing is published or sent without your yes.
 
@@ -90,9 +102,9 @@ useful alone, and better together.**
 
 ## On a phone
 
-| Teleprompter | Video Studio | Routines |
-|---|---|---|
-| ![Teleprompter on a phone](assets/teleprompter/home-light.png) | ![Video Studio on a phone](assets/video-studio/phone-light.png) | ![Routines on a phone](assets/routines/gallery-light.png) |
+| Teleprompter | Video Studio | Routines | Logo Lab |
+|---|---|---|---|
+| ![Teleprompter on a phone](assets/teleprompter/home-light.png) | ![Video Studio on a phone](assets/video-studio/phone-light.png) | ![Routines on a phone](assets/routines/gallery-light.png) | ![Logo Lab on a phone](assets/logo-lab/phone-light.png) |
 
 ---
 
@@ -101,15 +113,15 @@ useful alone, and better together.**
 | Program | Visibility |
 |---|---|
 | The Studio | public (this showcase) |
-| Teleprompter, Video Studio, Routines | private |
+| Teleprompter, Video Studio, Routines, Logo Lab | private |
 
 `projects/` holds a showcase page for each program, so the whole Studio can be read in one place. The programs
 themselves, their code and their docs are private.
 
 ---
 
-<sub>Built by Robert Richardson and his AI team at TechEase, Tyler, Texas. Teleprompter, Video Studio and Routines
-© TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with, endorsed by, or sponsored
+<sub>Built by Robert Richardson and his AI team at TechEase, Tyler, Texas. Teleprompter, Video Studio, Routines and Logo
+Lab © TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with, endorsed by, or sponsored
 by Anthropic. Screenshots use sample data.</sub>
 
 ```
