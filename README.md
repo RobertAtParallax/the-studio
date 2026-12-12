@@ -77,7 +77,7 @@ picture and have it drawn for you. Download a PNG, JPG, SVG or a layered PSD. Fr
 
 ## Built separate. Better together.
 
-The Studio keeps the same promise as [The Grid](https://github.com/RobertAtParallax/the-grid): **every program is
+The Studio keeps the same promise as [The Grid](https://github.com/RobertFromTechEase/the-grid): **every program is
 useful alone, and better together.**
 
 | You run | You get |

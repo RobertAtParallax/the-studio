@@ -60,6 +60,17 @@ will be.
 
 ![Play it all: the whole storyboard as a rough animatic](../assets/video-studio/storyboard-play-light.png)
 
+**▌ Animate it yourself, then use it in a real video**
+- Open a scene and an **Animate** strip sits under the picture: slide to a second, move or turn a piece, and that is a
+  key. A **Moves** shelf (wave, nod, point, slide in, pop, fade) writes the motion for you; you can still drag the keys.
+- **Your own pictures** join the kit: add a PNG or SVG from your phone or computer, give it a name and the point it
+  swings from, and it moves and animates like every other piece.
+- **Make the video** turns the board into a finished video in the right folder and on its card.
+- **Use in a reel** renders the pieces alone on a see-through background, so a cartoon can act over your talking-head
+  video the same way the step pictures float over you. Pick one scene or the whole board.
+
+![Make the video and Use in a reel, next to Play it all and Approve](../assets/video-studio/storyboard-reel-light.png)
+
 **▌ Phone and desktop**
 - One-handed on a phone. On a computer, the preview sits in the middle, words, style, versions and the team chat at
   the side, and a timeline across the bottom, with the keyboard shortcuts you expect.
